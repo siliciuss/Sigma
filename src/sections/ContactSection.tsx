@@ -82,7 +82,7 @@ const ContactSection = () => {
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
               Start Your{' '}
               <a 
-                href="https://www.silicius.com/cowork.html" 
+                href="https://www.silicius.com/cowork-ecosystem.html"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="hover:opacity-95 transition-opacity"
